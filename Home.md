@@ -5,6 +5,8 @@ Before getting started, you should make sure you have a decent editor for JSON f
 
 You may also want to look at some [[Examples]] of custom skill implementations.
 
+# Configuration
+
 To get started, create your configuration file with the path `Data/SKSE/Plugins/CustomSkills/MySkills.json`, where `MySkills` is a unique identifier for your skills menu. The basic outline of a configuration file looks like this:
 ```json
 {
@@ -63,4 +65,19 @@ Most of the fields in the above example are optional. A brief overview:
   * `experienceFormula` contains fields for configuring how [Skill XP](https://en.uesp.net/wiki/Skyrim:Leveling#Skill_XP) is calculated. `enableXPPerRank` determines whether leveling up the skill also grants level XP.
   * `nodes` defines the perks in the [[Skill Tree]] and their positions.
 
-it is recommended to first create the appropriate [[Globals and Keywords]], as these provide the basis for most features of the framework.
+You can start with just these fields, adding the rest as you go along.
+```json
+{
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/CustomSkills/main/docs/schema/CustomSkill.json",
+  "version": 1,
+  "skills": [
+    {
+      "id": "myskill",
+      "name": "My Custom Skill",
+      "description": "This skill is neat."
+    }
+  ]
+}
+```
+
+The next step is to create the appropriate [[Globals and Keywords]], as these provide the basis for most features of the framework.
