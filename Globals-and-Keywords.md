@@ -1,6 +1,7 @@
 Depending on how you want your custom skills to look and behave, you may need to create a number of designated Forms in order to take advantage of the appropriate framework features. Each of the items listed below is **optional**, so it is also technically possible to create a functioning custom skill without any of them. When you are done with these, you may move on to [[Showing the Skills Menu]].
 
 # Global Variables
+Global variables can be named however you like. They are designated in the config in the format `MyMod.esp|AAAAAA` with the name of the mod plugin and the load order independent FormID.
 
 ## Perk Points
 JSON key: `perkPoints` under the root object
