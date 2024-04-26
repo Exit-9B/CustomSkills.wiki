@@ -1,6 +1,7 @@
 Welcome to the CustomSkills wiki!
 
-The reference pages here will guide you on the process of creating custom skills. It is assumed that you already know how to use the [Creation Kit](https://store.steampowered.com/app/1946180/Skyrim_Special_Edition_Creation_Kit/).  
+The reference pages here will guide you on the process of creating custom skills. It is assumed that you already know how to use the [Creation Kit](https://store.steampowered.com/app/1946180/Skyrim_Special_Edition_Creation_Kit/).
+
 Before getting started, you should make sure you have a decent editor for JSON files, such as [Visual Studio Code](https://code.visualstudio.com/).
 
 You may also want to look at some [[Examples]] of custom skill implementations.
@@ -62,7 +63,7 @@ Most of the fields in the above example are optional. A brief overview:
   * `name` is the display name of the skill. It supports [[Localization]].
   * `description` is the in-game description of the skill. It supports [[Localization]].
   * `level`, `ratio`, `legendary`, and `color` are optional [[global variables|Globals and Keywords#global-variables]] that determine the display and behavior of the skill.
-  * `experienceFormula` contains fields for configuring how [Skill XP](https://en.uesp.net/wiki/Skyrim:Leveling#Skill_XP) is calculated. `enableXPPerRank` determines whether leveling up the skill also grants level XP.
+  * `experienceFormula` contains fields for configuring how [Skill XP](https://en.uesp.net/wiki/Skyrim:Leveling#Skill_XP) is calculated when [[Leveling]]. `enableXPPerRank` determines whether leveling up the skill also grants level XP.
   * `nodes` defines the perks in the [[Skill Tree]] and their positions.
 
 You can start with just these fields, adding the rest as you go along.
